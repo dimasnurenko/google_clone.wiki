@@ -174,7 +174,7 @@ workspaces.stream().
 Element project =
     createElement("project",
                   createElement("parent",
-                                createElement("groupId", "com.codenvy")));
+                                createElement("groupId", "element")));
 ```
 
 ##### For any other operator the break comes before the symbol
